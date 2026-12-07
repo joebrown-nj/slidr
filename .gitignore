@@ -1,0 +1,33 @@
+gitignore
+# Ignore everything in the root directory
+/*
+
+# Whitelist essential root files
+!.gitignore
+!README.md
+
+# Whitelist wp-content, then ignore everything inside it
+!wp-content/
+wp-content/*
+
+# Whitelist themes and plugins folders
+!wp-content/themes/
+!wp-content/plugins/
+!wp-content/mu-plugins/
+
+# Ignore all themes and plugins by default
+wp-content/themes/*
+wp-content/plugins/*
+wp-content/mu-plugins/*
+
+# Whitelist your custom themes and plugins (replace with your folder names)
+!wp-content/themes/your-custom-theme/
+!wp-content/plugins/your-custom-plugin/
+
+# Ignore build tools, OS files, and logs inside your tracked folders
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+*.log
+.env
